@@ -10,6 +10,6 @@ Issues/ Challenges : Decoding the algorithm underlying Linear prediction of spee
 
 Targets Achieved : None
 
-Technical Learnings : HTML2, Bootstrap, CSS, JavaScript and GitBash commands. 
+Technical Learnings : HTML5, Bootstrap, CSS, JavaScript and GitBash commands. 
 
 Behavioural Learnings : Learnt how to interact on collaborative social environment, and operating on open source environment enhanced. Slackbot helped to create and remind daily targets. 
